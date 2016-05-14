@@ -4,7 +4,7 @@
 
 ### `/guchi/login`
 #### request
-```
+```json
 {"name": "hoge"}
 ```
 #### response
@@ -31,7 +31,7 @@
 
 ### `/deai/login`
 #### request
-```
+```json
 {"name": "hoge"}
 ```
 #### response
