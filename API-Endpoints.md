@@ -29,7 +29,7 @@
 
 ## for Deai App
 
-### `/deai/users/login`
+### `/deai/login`
 #### request
 ```
 {"name": "hoge"}
